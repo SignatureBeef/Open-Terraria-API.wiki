@@ -26,3 +26,7 @@ OTAPI started with [DeathCradle](https://github.com/DeathCradle) and has evolved
 Where is Open-Terraria-API?
 ===========================
 OTAPI v2 is currently in early active development with help from Nyx. The project is available under the `v2` branch of the [OTAPI Repo](https://github.com/DeathCradle/Open-Terraria-API) on GitHub. It is licensed with the [MIT License](https://github.com/DeathCradle/Open-Terraria-API/blob/v2/LICENSE.txt).
+
+When is Open-Terraria-API?
+==========================
+Soon(TM)
