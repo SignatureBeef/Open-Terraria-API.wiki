@@ -1,3 +1,4 @@
+## Hooks
 Hook | Description
 ---- | -----------
 OTAPI.Hooks.Chest.QuickStack | 
@@ -83,29 +84,73 @@ OTAPI.Hooks.World.SpawnNpc | Occurs when the game is to spawn an npc
 OTAPI.Hooks.World.SpreadGrass | Occurs when the game is attempting to spread grass
 OTAPI.Hooks.World.Statue | Occurs when the game is to spawn a statue
 
-Generated using LINQPad 5 + Jolt + App.Config
+## Stats
+Hook | Count
+---- | -----------
+Total hooks in OTAPI v2 | 82
+OTAPI.Hooks.Chest | 1
+OTAPI.Hooks.Collision | 1
+OTAPI.Hooks.Command | 2
+OTAPI.Hooks.Console | 2
+OTAPI.Hooks.Game | 9
+OTAPI.Hooks.Item | 7
+OTAPI.Hooks.Net | 9
+OTAPI.Hooks.Net.RemoteClient | 2
+OTAPI.Hooks.Net.Socket | 2
+OTAPI.Hooks.Npc | 17
+OTAPI.Hooks.Player | 6
+OTAPI.Hooks.Projectile | 8
+OTAPI.Hooks.Tile | 3
+OTAPI.Hooks.Wiring | 1
+OTAPI.Hooks.World | 8
+OTAPI.Hooks.World.IO | 4
+
+### Page generated using LINQPad 5 + Jolt + App.Config
 ```C#
 void Main()
 {
   	XmlDocCommentReader reader = new XmlDocCommentReader(typeof(OTAPI.Hooks).Assembly);
+	
+	var hooks = GetAllTypes(typeof(OTAPI.Hooks))
+		.SelectMany(x => x.GetFields())
+	;
   
-	String.Join("\n", 
-		GetAllTypes(typeof(OTAPI.Hooks))
-			.SelectMany(x => x.GetFields())
-			.Select(x => new
-			{
-				Field = x.DeclaringType.FullName.Replace("+", ".") + "." + x.Name,
-				Comments = reader.GetComments(x)?.Value ?? ""
-			})
-			.OrderBy(x => x.Field)
-			.Select(x => x.Field + " | " + String.Join("<br>", 
-						x.Comments
-							.Trim()
-							.Split(new [] {'\n'}, StringSplitOptions.RemoveEmptyEntries)
-							.Select(l => l.Trim())
+  	(
+		(
+			"## Hooks\n" +
+			"Hook | Description\n" +
+			"---- | -----------\n" + 
+			String.Join("\n", hooks
+				.Select(x => new
+				{
+					Field = x.DeclaringType.FullName.Replace("+", ".") + "." + x.Name,
+					Comments = reader.GetComments(x)?.Value ?? ""
+				})
+				.OrderBy(x => x.Field)
+				.Select(x => x.Field + " | " + String.Join("<br>", 
+							x.Comments
+								.Trim()
+								.Split(new [] {'\n'}, StringSplitOptions.RemoveEmptyEntries)
+								.Select(l => l.Trim())
+						)
 					)
-				)
+			)
 		)
+		+ "\n\n## Stats\n" +
+		(
+			"Hook | Count\n" +
+			"---- | -----------\n" + 
+			"Total hooks in OTAPI v2 | " + hooks.Count() + "\n" + 
+			String.Join("\n",
+				hooks
+					.Select(x => x.DeclaringType.FullName)
+					.OrderBy(x => x)
+					.Distinct()
+					.Select(x => x.Replace("+", ".") + " | " + hooks.Where(y => y.DeclaringType.FullName == x).Count())
+			)
+		)
+		+ "\n\n### Page generated using LINQPad 5 + Jolt + App.Config\n```C#\n```"
+	)
 		.Dump()
 	;
 }
