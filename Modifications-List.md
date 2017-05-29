@@ -1,5 +1,5 @@
-## Modification
-Modification | Description
+## Modifications
+Assembly/Modification | Description
 ---- | -----------
 [ChangeArchitecture/ChangeArchitecture](https://github.com/DeathCradle/Open-Terraria-API/tree/master/OTAPI.Modifications/OTAPI.Modifications.ChangeArchitecture) | Changes the architecture of the server assembly from x86 to match OTAPI
 [Chest.Item.Add/QuickStack](https://github.com/DeathCradle/Open-Terraria-API/tree/master/OTAPI.Modifications/OTAPI.Modifications.Chest.Item.Add) | 
@@ -104,8 +104,8 @@ void Main()
 				Modifications = GetTypesLoaded(x.Assembly).Where(t => typeof(OTAPI.Patcher.Engine.Modification.ModificationBase).IsAssignableFrom(t))
 			});
 	(
-		"## Modification\n" +
-		"Modification | Description\n" +
+		"## Modifications\n" +
+		"Assembly/Modification | Description\n" +
 		"---- | -----------\n" + 
 		String.Join("\n", modifications
 			.SelectMany(x => x.Modifications.Select(y => new {
