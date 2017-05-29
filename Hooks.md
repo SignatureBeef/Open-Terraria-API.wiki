@@ -105,7 +105,7 @@ OTAPI.Hooks.Wiring | 1
 OTAPI.Hooks.World | 8
 OTAPI.Hooks.World.IO | 4
 
-### Page generated using LINQPad 5 + Jolt + App.Config
+### Page generated using LINQPad 5 + Jolt.NET + App.Config
 ```C#
 void Main()
 {
@@ -149,7 +149,7 @@ void Main()
 					.Select(x => x.Replace("+", ".") + " | " + hooks.Where(y => y.DeclaringType.FullName == x).Count())
 			)
 		)
-		+ "\n\n### Page generated using LINQPad 5 + Jolt + App.Config\n```C#\n```"
+		+ "\n\n### Page generated using LINQPad 5 + Jolt.NET + App.Config\n```C#\n```"
 	)
 		.Dump()
 	;
