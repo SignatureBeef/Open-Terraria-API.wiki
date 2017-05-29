@@ -90,7 +90,7 @@ Info | Count
 ---- | -----------
 Total modifications in OTAPI v2 | 137
 
-### Page generated using LINQPad 5 + Jolt
+### Page generated using LINQPad 5 + Jolt.NET
 ```C#
 void Main()
 {
@@ -131,7 +131,7 @@ void Main()
 			"---- | -----------\n" + 
 			"Total modifications in OTAPI v2 | " + modifications.Count()
 		)
-		+ "\n\n### Page generated using LINQPad 5 + Jolt\n```C#\n```"
+		+ "\n\n### Page generated using LINQPad 5 + Jolt.NET\n```C#\n```"
 	)
 		.Dump()
 	;
