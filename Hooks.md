@@ -157,13 +157,6 @@ void Main()
 
 static IEnumerable<Type> GetAllTypes(Type parent)
 {
-	foreach (var nested in parent.GetNestedTypes())
-	{
-		yield return nested;
-		foreach (var child in GetAllTypes(nested))
-		{
-			yield return child;
-		}
-	}
+	return parent.GetNestedTypes().SelectMany(nested => new [] {nested}.Concat(GetAllTypes(nested)));
 }
 ```
