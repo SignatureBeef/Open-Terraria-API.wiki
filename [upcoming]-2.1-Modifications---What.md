@@ -22,7 +22,7 @@ Plugin Directory: /modifications
 ModFramework uses the modifications directory to look for .dll plugins to load upon startup of patch and runtime events. 
 Your assembly will then be piped to both ModFramework and MonoMod.
 
-ModFramework will allow your plugin to register a static method decorated with a [ModificationAttribute](https://github.com/DeathCradle/Open-Terraria-API/blob/upcoming/ModFramework/ModificationAttribute.cs#L88).
+ModFramework will allow your plugin to register a static method decorated with a [ModificationAttribute](https://github.com/DeathCradle/Open-Terraria-API/blob/upcoming/ModFramework/ModificationAttribute.cs#L88) which can be used to hook into [ModFramework events](https://github.com/DeathCradle/Open-Terraria-API/blob/upcoming/ModFramework/ModificationAttribute.cs#L30).
 <br/>
 MonoMod will allow you to declare C# to be merged into the final assembly, or to describe [MonoMod patches](https://github.com/MonoMod/MonoMod#example-patch) to rework the Terraria assembly.
 
