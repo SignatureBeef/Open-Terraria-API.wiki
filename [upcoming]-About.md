@@ -34,7 +34,7 @@ All OTAPI builds support C#/lua/js scripts with reload-on-save features, however
 | Windows Server for Mobile | Cross platform NuGet package produced. [![OTAPI.Upcoming.Mobile](https://img.shields.io/nuget/vpre/OTAPI.Upcoming.Mobile?label=OTAPI.Upcoming.Mobile)](https://www.nuget.org/packages/OTAPI.Upcoming.Mobile) | 1.4.0.5 | &#x2611; |
 | Linux Server for Mobile | not required or supported | | &#x2611; |
 | MacOS Server for Mobile | not required or supported | | &#x2611; |
-| Windows Client for PC | NO INSTALELR YET, will only install to existing installation when implemented, Xna is replaced with FNA and x64 enabled. | 1.4.2.3 | &#x2612; |
+| Windows Client for PC | NO INSTALLER YET, will only install to existing installation when implemented, Xna is replaced with FNA and x64 enabled. | 1.4.2.3 | &#x2612; |
 | MacOS Client for PC | Full support to install a patched OTAPI into an existing MacOS install (Steam/Gog) | 1.4.2.3 | &#x2611; |
 | Linux Client for PC | not yet supported but planned. should be similar to MacOS |  | &#x2612; |
 | iOS Client | not supported or planned |  | &#x2612; |
