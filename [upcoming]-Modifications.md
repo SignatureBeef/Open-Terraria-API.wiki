@@ -14,8 +14,31 @@ OTAPI has a few small runtime examples that can be found in the [Client Installe
 
 ## What languages can I use, and what limitations are there?
 
+## Compiled .NET modifications (.dll's)
+Supports: Declaratively define meta data, Patch time events, Runtime events
+<br/>
+Output Directory: /modifications
+
+ModFramework uses the modifications directory to look for .dll plugins to load upon startup of patch and runtime events. 
+Your assembly will then be piped to both ModFramework and MonoMod.
+
+ModFramework will allow your plugin to register a static method decorated with a [ModificationAttribute](https://github.com/DeathCradle/Open-Terraria-API/blob/upcoming/ModFramework/ModificationAttribute.cs#L88).
+<br/>
+MonoMod will allow you to declare C# to be merged into the final assembly, or to describe [MonoMod patches](https://github.com/MonoMod/MonoMod#example-patch) to rework the Terraria assembly.
+
+[See OTAPI C# Library examples here](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/examples)
+<br/>
+[See ModFramework plugin for CSharp Scripts(Roslyn) here](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/ModFramework.Modules.CSharp)
+<br/>
+[See ModFramework plugin for JavaScript here](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/ModFramework.Modules.ClearScript)
+<br/>
+[See ModFramework plugin for Lua here](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/ModFramework.Modules.Lua)
+
+
 ### C# Top Level Scripts
 Supports: Declaratively define meta data, Patch time events, One file format
+<br/>
+Output Directory: /csharp/plugins/toplevel
 
 Top Level Scripts are one file scripts with minimal C# which can be used to hook in to the patch events, and/or even define extra C# members and have them merged into the final assembly.
 <br/>
@@ -25,24 +48,32 @@ Read more from [Microsoft about top level scripts](https://docs.microsoft.com/en
 
 ### C# Patches
 Supports: Declaratively define meta data, One file format
+<br/>
+Output Directory: /csharp/plugins/patches
 
-The patches directory provides a wrapper around MonoMod patches, while only needing to write a single .cs file. These script can only add or alter the assembly as per MonoMod documentation. They are essentially compiled on the fly to a C# library dll.
+The patches directory provides a wrapper around MonoMod patches, while only needing to write a single .cs file. They are essentially compiled on load to a C# dll and loaded into MonoMod.
 <br/>
 [See OTAPI's patch examples here](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/Patches).
 
 ### C# Shims
 Supports: Declaratively define meta data, Patch time events, Runtime events, One file format
+<br/>
+Output Directory: /csharp/plugins/shims
 
 The shim directory is essentially just a folder based structure, each that can contain one or more files that will be compiled into a single assembly and then loaded as a normal C# dll/assembly through MonoMod.
-<br/>
+
 [See OTAPI's shim examples here](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/Shims).
 
 ### Javascript
 Supports: Defining metadata using Mono.Cecil, Patch time events, Runtime events, One file format, ES6 modules
+<br/>
+Directory: /clearscript
+<br/>
+Warning: Runtime & patch api may not be fully completed.
 
 Use javascript for creating patch or runtime modifications. These scripts can import CLR assemblies using the AddHostObject import, and is also able to attach to most .NET events using [ClearScript's event connections](https://microsoft.github.io/ClearScript/Tutorial/FAQtorial.html).
 <br/>
-ModFramework.Modules.ClearScript is used to load these modules and is built using [Microsoft.ClearScript](https://github.com/microsoft/ClearScript).
+[ModFramework.Modules.ClearScript](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/ModFramework.Modules.ClearScript) is used to load these modules and is built using [Microsoft.ClearScript](https://github.com/microsoft/ClearScript).
 
 [Patch scripts examples](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/JavaScript)
 <br/>
@@ -51,5 +82,19 @@ ModFramework.Modules.ClearScript is used to load these modules and is built usin
 [Client runtime example](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Client.Installer/clearscript)
 
 ### Lua
+Supports: Defining metadata using Mono.Cecil, Patch time events, Runtime events, One file format, ES6 modules
+<br/>
+Directory: /lua
+<br/>
+Warning: Runtime & patch api may not be fully completed.
 
-*WIP
+Use .lua files to create a patch or runtime modifications. The [ModFramework.Modules.Lua](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/ModFramework.Modules.Lua) module is built on [NLua](https://github.com/NLua/NLua) and is still early on in its development.
+
+[Patch scripts examples](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/Lua)
+<br/>
+[Server runtime example](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Server.Launcher/lua)
+<br/>
+[Client runtime example](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Client.Installer/lua)
+
+## Suggestions or further questions
+Feel free to submit improvements or ask questions in [the community repo discussions](https://github.com/DeathCradle/Open-Terraria-API/discussions).
