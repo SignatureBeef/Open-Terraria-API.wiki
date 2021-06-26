@@ -41,7 +41,7 @@ dotnet restore OTAPI.Client.Installer.sln
 `dotnet run --project ../../../OTAPI.Patcher.csproj --framework net5.0`
 
 # Patcher options
-The patcher will currently present you the following options, depending on on what you wish to do will also determine how you later run the output assembly.
+The patcher will currently present you the following options, depending on what you wish to do will also determine how you later run the output assembly.
 
 * [p] - OTAPI PC Server
 
@@ -50,7 +50,6 @@ This will download TerrariaServer for PC, patch it and produce a OTAPI.dll
 * [m] - OTAPI Mobile Server
 
 This will download TerrariaServer for Mobile, patch it and produce a OTAPI.dll.
-
 
 * [c] - OTAPI Client
 
