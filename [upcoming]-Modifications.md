@@ -38,6 +38,18 @@ The shim directory is essentially just a folder based structure, each that can c
 [See OTAPI's shim examples here](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/Shims).
 
 ### Javascript
-Supports: Define metadata using Mono.Cecil, Patch time events, Runtime events, One file format
+Supports: Defining metadata using Mono.Cecil, Patch time events, Runtime events, One file format, ES6 modules
 
-* WIP
+Use javascript for creating patch or runtime modifications. These scripts can import CLR assemblies using the AddHostObject import, and is also able to attach to most .NET events using [ClearScript's event connections](https://microsoft.github.io/ClearScript/Tutorial/FAQtorial.html).
+<br/>
+ModFramework.Modules.ClearScript is used to load these modules and is built using [Microsoft.ClearScript](https://github.com/microsoft/ClearScript).
+
+[Patch scripts examples](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/JavaScript)
+<br/>
+[Server runtime example](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Server.Launcher/clearscript)
+<br/>
+[Client runtime example](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Client.Installer/clearscript)
+
+### Lua
+
+*WIP
