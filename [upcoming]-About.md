@@ -18,7 +18,13 @@ The stack consists upon:
 * [MonoMod](https://github.com/MonoMod/MonoMod) for applying patches and generating runtime events/hooks.
 
 ## Terraria support
-In all supported builds C#/lua/js scripts are supported, however you may need to install the additional ModFramework module plugins if you use this in another project.
+Server assemblies used in the patching process are freely available at [Terraria's website](http://terraria.org).
+<br/>
+If you intend to patch a client version, you must own an existing copy of Terraria and have it installed in the default path of your machine. The [OTAPI Project](https://github.com/DeathCradle/Open-Terraria-API/) does not host or contain the original source file so it will side load itself into the existing installation.
+<br/>
+On MacOS OTAPI will install itself to a new directory within the existing Terraria.app directory, and it will then backup and patch your existing launch scripts; giving us the future use to be able to switch between a vanilla environment or the default OTAPI modded environment.
+
+All OTAPI builds support C#/lua/js scripts with reload-on-save features, however you may need to install the additional ModFramework module plugins if you use this in another project.
 
 | Variant | Status | Version | |
 | ---- | ---- | ---- | ---- |
@@ -29,7 +35,7 @@ In all supported builds C#/lua/js scripts are supported, however you may need to
 | Linux Server for Mobile | not required or supported | | &#x2611; |
 | MacOS Server for Mobile | not required or supported | | &#x2611; |
 | Windows Client for PC | NO INSTALELR YET, will only install to existing installation when implemented, Xna is replaced with FNA and x64 enabled. | 1.4.2.3 | &#x2612; |
-| MacOS Client for PC | Can only install to existing installation | 1.4.2.3 | &#x2611; |
+| MacOS Client for PC | Full support to install a patched OTAPI into an existing MacOS install (Steam/Gog) | 1.4.2.3 | &#x2611; |
 | Linux Client for PC | not yet supported but planned. should be similar to MacOS |  | &#x2612; |
 | iOS Client | not supported or planned |  | &#x2612; |
 | Android Client | not supported or planned |  | &#x2612; |
