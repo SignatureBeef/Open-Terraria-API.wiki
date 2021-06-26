@@ -3,7 +3,7 @@
 * [2.1. Modifications - What](https://github.com/DeathCradle/Open-Terraria-API/wiki/%5Bupcoming%5D-2.1-Modifications---What)
 * [2.2. Modifications - How to](https://github.com/DeathCradle/Open-Terraria-API/wiki/%5Bupcoming%5D-2.2-Modifications---How-to)
 * [3. Existing modifications](https://github.com/DeathCradle/Open-Terraria-API/wiki/%5Bupcoming%5D-3.-Existing-modifications)
-* [4. ProducingOTAPI on your own](https://github.com/DeathCradle/Open-Terraria-API/wiki/%5Bupcoming%5D-4.-Producing-OTAPI-on-your-own)
+* [4. Producing OTAPI on your own](https://github.com/DeathCradle/Open-Terraria-API/wiki/%5Bupcoming%5D-4.-Producing-OTAPI-on-your-own)
 
 ###### [LEGACY](https://github.com/DeathCradle/Open-Terraria-API/tree/master)
 * [[About|Home]]
