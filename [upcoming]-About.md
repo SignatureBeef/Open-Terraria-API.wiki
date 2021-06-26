@@ -16,3 +16,20 @@ The stack consists upon:
 * ModFramework Modules, additional plugins to add [c#](https://www.nuget.org/packages/ModFramework.Modules.CSharp/), [javascript](https://www.nuget.org/packages/ModFramework.Modules.ClearScript/) and [lua](https://www.nuget.org/packages/ModFramework.Modules.Lua/) scripts, for both patching and runtime.
 * [FNA](https://github.com/FNA-XNA/FNA/) for use on the client variants, for a consistent codebase on all platforms. Servers use the [Xna shims](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/Shims/Xna) instead.
 * [MonoMod](https://github.com/MonoMod/MonoMod) for applying patches and generating runtime events/hooks.
+
+## Terraria support
+In all supported builds C#/lua/js scripts are supported, however you may need to install the additional ModFramework module plugins if you use this in another project.
+
+| Variant | Status | Version | |
+| ---- | ---- | ---- | ---- |
+| Windows Server for PC | Cross platform NuGet package produced. [![OTAPI.Upcoming](https://img.shields.io/nuget/vpre/OTAPI.Upcoming?label=OTAPI.Upcoming)](https://www.nuget.org/packages/OTAPI.Upcoming/) | 1.4.2.3 | &#x2611; |
+| Linux Server for PC | not required or supported | | &#x2611; |
+| MacOS Server for PC | not required or supported | | &#x2611; |
+| Windows Server for Mobile | Cross platform NuGet package produced. [![OTAPI.Upcoming.Mobile](https://img.shields.io/nuget/vpre/OTAPI.Upcoming.Mobile?label=OTAPI.Upcoming.Mobile)](https://www.nuget.org/packages/OTAPI.Upcoming.Mobile) | 1.4.0.5 | &#x2611; |
+| Linux Server for Mobile | not required or supported | | &#x2611; |
+| MacOS Server for Mobile | not required or supported | | &#x2611; |
+| Windows Client for PC | Can only install to existing installation, Xna is replaced with FNA and x64 enabled. | 1.4.2.3 | &#x2611; |
+| MacOS Client for PC | Can only install to existing installation | 1.4.2.3 | &#x2611; |
+| Linux Client for PC | not yet supported but planned. should be similar to MacOS |  | &#x2612; |
+| iOS Client | not supported or planned |  | &#x2612; |
+| Android Client | not supported or planned |  | &#x2612; |
