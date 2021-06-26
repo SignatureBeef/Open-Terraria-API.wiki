@@ -3,7 +3,7 @@ This page is a manually updated list of modifications that are currently used to
 Note: Documentation is still being written
 
 # Client mods
-| Type | Module | Platforms | Comment |
+| Type | Mod | Platforms | Comment |
 | ---- | ---- | ---- | ---- |
 | module | [System.Windows.Forms](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/Shims/System.Windows.Forms) | Client & Server |  Shims and relinks System.Windows.Forms |
 | toplevel | [ChangeAssemblyName.Both.cs](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/TopLevelScripts/ChangeAssemblyName.Both.cs) | Client & Server |  A mod to change the Terraria or TerrariaServer name to OTAPI so cross platform plugins only need to reference one assembly name |
@@ -12,11 +12,12 @@ Note: Documentation is still being written
 | patch | [Terraria.NetMessage.Both.cs](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/Patches/Terraria.NetMessage.Both.cs) | Client & Server |  Creates Hooks.NetMessage.SendData. Allows plugins to listen on packet requests. |
 | patch | [Terraria.Program.Both.cs](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/Patches/Terraria.Program.Both.cs) | Client & Server |  Fixes platform issues in Terraria.Program.DisplayException |
 | patch | [Terraria.Program.Both.cs](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/Patches/Terraria.Program.Both.cs) | Client & Server |  Initiates the client module system |
-
-
+| script | [Test.Client.js](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/JavaScript/Test.Client.js) | Client |  Example javascript modification. Does nothing apart from call the Modder CLR instance. |
+| script | [module-test-both/index.js](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/JavaScript/module-test-both/index.js) | Client & Server |  Example javascript module. Does nothing apart from call the Modder CLR instance. |
+| script | [Test.Client.lua](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/Lua/Test.Client.lua) | Client |  Example lua modification. Does nothing apart from call the Modder CLR instance. |
 
 # Server mods
-| Type | Module | Platforms | Comment |
+| Type | Mod | Platforms | Comment |
 | ---- | ---- | ---- | ---- |
 | module | [System.Drawing](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/Shims/System.Drawing) | Server |  Shims and relinks System.Drawing.Graphics |
 | module | [System.Windows.Forms](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/Shims/System.Windows.Forms) | Client & Server |  Shims and relinks System.Windows.Forms |
@@ -64,5 +65,8 @@ Note: Documentation is still being written
 | patch | [ModifyCollisionSwitchTiles.Server.cs](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/Patches/ModifyCollisionSwitchTiles.Server.cs) | Server |  Creates Hooks.Collision.PressurePlate. |
 | patch | [Terraria.Program.Both.cs](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/Patches/Terraria.Program.Both.cs) | Client & Server |  Fixes platform issues in Terraria.Program.DisplayException |
 | patch | [Terraria.Program.Both.cs](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/Patches/Terraria.Program.Both.cs) | Client & Server |  Initiates the client module system |
+| script | [module-test-both/index.js](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/JavaScript/module-test-both/index.js) | Client & Server |  Example javascript module. Does nothing apart from call the Modder CLR instance. |
+
+
 
 
