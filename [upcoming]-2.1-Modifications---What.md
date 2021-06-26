@@ -17,7 +17,7 @@ OTAPI has a few small runtime examples that can be found in the [Client Installe
 ## Compiled .NET modifications (.dll's)
 Supports: Declaratively define meta data, Patch time events, Runtime events
 <br/>
-Output Directory: /modifications
+Plugin Directory: /modifications
 
 ModFramework uses the modifications directory to look for .dll plugins to load upon startup of patch and runtime events. 
 Your assembly will then be piped to both ModFramework and MonoMod.
@@ -38,7 +38,7 @@ MonoMod will allow you to declare C# to be merged into the final assembly, or to
 ### C# Top Level Scripts
 Supports: Declaratively define meta data, Patch time events, One file format
 <br/>
-Output Directory: /csharp/plugins/toplevel
+Plugin Directory: /csharp/plugins/toplevel
 
 Top Level Scripts are one file scripts with minimal C# which can be used to hook in to the patch events, and/or even define extra C# members and have them merged into the final assembly.
 <br/>
@@ -49,7 +49,7 @@ Read more from [Microsoft about top level scripts](https://docs.microsoft.com/en
 ### C# Patches
 Supports: Declaratively define meta data, One file format
 <br/>
-Output Directory: /csharp/plugins/patches
+Plugin Directory: /csharp/plugins/patches
 
 The patches directory provides a wrapper around MonoMod patches, while only needing to write a single .cs file. They are essentially compiled on load to a C# dll and loaded into MonoMod.
 <br/>
@@ -58,7 +58,7 @@ The patches directory provides a wrapper around MonoMod patches, while only need
 ### C# Shims
 Supports: Declaratively define meta data, Patch time events, Runtime events, One file format
 <br/>
-Output Directory: /csharp/plugins/shims
+Plugin Directory: /csharp/plugins/shims
 
 The shim directory is essentially just a folder based structure, each that can contain one or more files that will be compiled into a single assembly and then loaded as a normal C# dll/assembly through MonoMod.
 
@@ -67,7 +67,7 @@ The shim directory is essentially just a folder based structure, each that can c
 ### Javascript
 Supports: Defining metadata using Mono.Cecil, Patch time events, Runtime events, One file format, ES6 modules
 <br/>
-Directory: /clearscript
+Plugin Directory: /clearscript
 <br/>
 Warning: Runtime & patch api may not be fully completed.
 
@@ -84,7 +84,7 @@ Use javascript for creating patch or runtime modifications. These scripts can im
 ### Lua
 Supports: Defining metadata using Mono.Cecil, Patch time events, Runtime events, One file format, ES6 modules
 <br/>
-Directory: /lua
+Plugin Directory: /lua
 <br/>
 Warning: Runtime & patch api may not be fully completed.
 
