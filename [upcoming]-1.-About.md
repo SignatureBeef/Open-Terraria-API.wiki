@@ -39,4 +39,4 @@ All OTAPI builds support C#/lua/js scripts with reload-on-save features, however
 | Linux Client for PC | not yet supported but planned. should be similar to MacOS |  | &#x2612; |
 | iOS Client | not supported or planned |  | &#x2612; |
 | Android Client | not supported or planned |  | &#x2612; |
-| tModLoader Server | work has conducted in testing support for TML on Terraria 1.3, but will have a clear outcome when 1.4 is released. | 1.3.5.3 | &#x2612; |
+| tModLoader Server | work has conducted in testing support for TML on Terraria 1.3, but no clear outcome until 1.4 support is released. | 1.3.5.3 | &#x2612; |
