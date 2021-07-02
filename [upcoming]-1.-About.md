@@ -36,7 +36,7 @@ All OTAPI builds support C#/lua/js scripts via plugins, however you may need to 
 | MacOS Server for Mobile | not required or supported | | &#x2611; |
 | Windows Client for PC | Full support to install a patched OTAPI into an existing Windows install (steam confirmed), Xna is replaced with FNA and x64 enabled. | 1.4.2.3 | &#x2611; |
 | MacOS Client for PC | Full support to install a patched OTAPI into an existing MacOS install (Steam/Gog confirmed) | 1.4.2.3 | &#x2611; |
-| Linux Client for PC | not yet supported but planned. should be similar to MacOS |  | &#x2612; |
+| Linux Client for PC | partially working. patching to existing steam install but scripts crash (might be VM related) |  | &#x2612; |
 | iOS Client | not supported or planned |  | &#x2612; |
 | Android Client | not supported or planned |  | &#x2612; |
 | tModLoader Server | work has conducted in testing support for TML on Terraria 1.3, but no clear outcome until 1.4 support is released. | 1.3.5.3 | &#x2612; |
