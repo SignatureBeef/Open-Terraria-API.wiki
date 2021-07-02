@@ -95,6 +95,3 @@ Use .lua files to create a patch or runtime modifications. The [ModFramework.Mod
 [Server runtime example](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Server.Launcher/lua)
 <br/>
 [Client runtime example](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Client.Installer/lua)
-
-## Suggestions or further questions
-Feel free to submit improvements or ask questions in [the community repo discussions](https://github.com/DeathCradle/Open-Terraria-API/discussions).
