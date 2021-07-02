@@ -1,6 +1,8 @@
-For all patch time modifications, you would add files to the relevant section of [OTAPI.Scripts](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts) or your would create your own [ModFramework Module](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/examples).
+This page will help you start making modifications of your own.
 
-For runtime modifications you would typically drop in a file to the appropriate loader folders as described in the sections below.
+To create a patch time modifications, you would add files to the relevant section of [OTAPI.Scripts](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts) or your would create your own [ModFramework Module](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/examples).
+
+To create a runtime modifications you would typically drop in a file to the appropriate loader folders as described in the sections below.
 
 # Root Paths
 
