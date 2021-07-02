@@ -12,6 +12,7 @@ To find these paths refer to the appropriate platform below:
 | ---- | ---- |
 | Cross Platform Server (PC & Mobile) | `<extracted folder>/` |
 | OSX Client | `/Applications/Terraria.app/Contents/otapi/`|
+| Steam | `<steamlibraryfolder>/steamapps/common/Terraria/otapi` |
 
 # Precompiled dll
 
