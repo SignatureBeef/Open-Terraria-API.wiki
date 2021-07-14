@@ -5,10 +5,6 @@ Even though OTAPI3 is a complete re-write, most of the hooks still exist in one 
 The OTAPI.Hooks class still exists in OTAPI.dll, but is only provided for manual IL reworked hooks.
 OTAPI.Runtime.dll is used for most traditional before/after wrapped hooks and can be subscribed to at runtime without the need of pre-compilation or custom IL/wrapping.
 
-Examples of TShock being ported from v2 to v3:
-* [TSAPI](https://github.com/DeathCradle/TerrariaAPI-Server/tree/otapi3/TerrariaApi.Server/Hooking)
-* [TShock](https://github.com/DeathCradle/TShock/blob/otapi3/TShockAPI/TShock.cs#L200)
-
 # Additional files
 OTAPI v2 was a single dll, this version has a few more dependencies such as ModFramework and MonoMod. If you are concerned about too many files, try and use the new single file publish tools available for you from .net5+ otherwise add some extra assembly resolve handlers and place the binaries in a sub folder.
 
@@ -31,3 +27,9 @@ Examples of new tooling:
 * [Remapping](https://github.com/DeathCradle/Open-Terraria-API/blob/upcoming/OTAPI.Scripts/TopLevelScripts/ITile.Server.cs)
 * [Array to ICollection](https://github.com/DeathCradle/Open-Terraria-API/blob/upcoming/OTAPI.Scripts/TopLevelScripts/ITileCollection.Server.cs)
 * [Fields to properties](https://github.com/DeathCradle/Open-Terraria-API/blob/upcoming/OTAPI.Scripts/TopLevelScripts/ITileProperties.Server.cs)
+
+# Porting examples
+
+Examples of TShock being ported from v2 to v3:
+* [TSAPI](https://github.com/DeathCradle/TerrariaAPI-Server/tree/otapi3/TerrariaApi.Server/Hooking)
+* [TShock](https://github.com/DeathCradle/TShock/blob/otapi3/TShockAPI/TShock.cs#L200)
