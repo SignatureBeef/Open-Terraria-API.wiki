@@ -1,4 +1,4 @@
-Even though OTAPI3 is a complete re-write, most of the hooks still exist in one form or another - they have either been rewritten or renamed to align better with Terraria conventions.
+Even though OTAPI3 is a complete re-write, most of the hooks still exist in one form or another - they have either been rewritten, renamed to align better with Terraria conventions or are completely supported by auto-generated runtime hooks.
 
 # Hooks
 
