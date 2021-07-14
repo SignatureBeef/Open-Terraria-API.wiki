@@ -73,7 +73,7 @@ Warning: Runtime & patch api may not be fully completed.
 
 Use javascript for creating patch or runtime modifications. These scripts can import CLR assemblies using the AddHostObject import, and is also able to attach to most .NET events using [ClearScript's event connections](https://microsoft.github.io/ClearScript/Tutorial/FAQtorial.html).
 <br/>
-[ModFramework.Modules.ClearScript](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/ModFramework.Modules.ClearScript) is used to load these modules and is built using [Microsoft.ClearScript](https://github.com/microsoft/ClearScript).
+[ModFramework.Modules.ClearScript](https://github.com/DeathCradle/ModFramework.NET/tree/default/ModFramework.Modules.ClearScript) is used to load these modules and is built using [Microsoft.ClearScript](https://github.com/microsoft/ClearScript).
 
 [Patch scripts examples](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/JavaScript)
 <br/>
@@ -88,7 +88,7 @@ Plugin Directory: /lua
 <br/>
 Warning: Runtime & patch api may not be fully completed.
 
-Use .lua files to create a patch or runtime modifications. The [ModFramework.Modules.Lua](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/ModFramework.Modules.Lua) module is built on [NLua](https://github.com/NLua/NLua) and is still early on in its development.
+Use .lua files to create a patch or runtime modifications. The [ModFramework.Modules.Lua](https://github.com/DeathCradle/ModFramework.NET/tree/default/ModFramework.Modules.Lua) module is built on [NLua](https://github.com/NLua/NLua) and is still early on in its development.
 
 [Patch scripts examples](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/Lua)
 <br/>
