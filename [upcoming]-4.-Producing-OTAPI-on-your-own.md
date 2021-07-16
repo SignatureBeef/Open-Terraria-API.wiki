@@ -28,9 +28,12 @@ dotnet restore OTAPI.Mods.sln
 dotnet restore OTAPI.Server.Launcher.sln
 dotnet restore OTAPI.Client.Installer.sln
 ```
-5. Build the mod patching solution
+5. Clean and build the mod patching solution. Rebuilding will ensure any changes to external scripts are copied during project building.
 
-`dotnet build OTAPI.Mods.sln`
+```
+dotnet clean OTAPI.Mods.sln
+dotnet build OTAPI.Mods.sln
+```
 
 6. Move to the output directory, where all the assemblies are located
 
