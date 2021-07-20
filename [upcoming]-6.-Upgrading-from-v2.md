@@ -41,11 +41,11 @@ Use this table to see where your hook now resides.
 | -- | -- |
 | OTAPI.Hooks.Game.StatusTextWrite | OTAPI.Hooks.Main.StatusTextChange |
 | OTAPI.Hooks.Player.NameCollision | OTAPI.Hooks.MessageBuffer.NameCollision |
-| OTAPI.Hooks.Player.Announce | |
-| OTAPI.Hooks.Player.PreGreet | |
-| OTAPI.Hooks.Player.PostGreet | |
-| OTAPI.Hooks.Player.PreUpdate | |
-| OTAPI.Hooks.Player.PostUpdate | |
+| OTAPI.Hooks.Player.Announce | OTAPI.Hooks.NetMessage.PlayerAnnounce |
+| OTAPI.Hooks.Player.PreGreet | On.Terraria.NetMessage.greetPlayer |
+| OTAPI.Hooks.Player.PostGreet | On.Terraria.NetMessage.greetPlayer |
+| OTAPI.Hooks.Player.PreUpdate | On.Terraria.Player.Update |
+| OTAPI.Hooks.Player.PostUpdate | On.Terraria.Player.Update |
 | OTAPI.Hooks.Net.RemoteClient.PreReset | |
 | OTAPI.Hooks.Net.RemoteClient.PostReset | |
 | OTAPI.Hooks.Net.Socket.Accepted | |
