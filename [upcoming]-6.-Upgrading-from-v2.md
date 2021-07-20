@@ -32,3 +32,72 @@ Examples of new tooling:
 Examples of TShock being ported from v2 to v3:
 * [TSAPI](https://github.com/DeathCradle/TerrariaAPI-Server/tree/otapi3/TerrariaApi.Server/Hooking)
 * [TShock](https://github.com/DeathCradle/TShock/blob/otapi3/TShockAPI/TShock.cs#L200)
+
+# Hook upgrade paths
+Use this table to see where your hook now resides.
+
+
+| v2 | v3 |
+| -- | -- |
+| OTAPI.Hooks.Game.StatusTextWrite | OTAPI.Hooks.Main.StatusTextChange |
+| OTAPI.Hooks.Player.NameCollision | OTAPI.Hooks.MessageBuffer.NameCollision |
+| OTAPI.Hooks.Player.Announce | |
+| OTAPI.Hooks.Player.PreGreet | |
+| OTAPI.Hooks.Player.PostGreet | |
+| OTAPI.Hooks.Player.PreUpdate | |
+| OTAPI.Hooks.Player.PostUpdate | |
+| OTAPI.Hooks.Net.RemoteClient.PreReset | |
+| OTAPI.Hooks.Net.RemoteClient.PostReset | |
+| OTAPI.Hooks.Net.Socket.Accepted | |
+| OTAPI.Hooks.Net.Socket.Create | |
+| OTAPI.Hooks.Net.ReceiveData | |
+| OTAPI.Hooks.Net.StartBroadCasting | |
+| OTAPI.Hooks.Net.StopBroadCasting | |
+| OTAPI.Hooks.Net.CheckBytes | |
+| OTAPI.Hooks.Net.BeforeSendChatMessageToClient | |
+| OTAPI.Hooks.Net.AfterSendChatMessageToClient | |
+| OTAPI.Hooks.Net.BeforeBroadcastChatMessage | |
+| OTAPI.Hooks.Net.AfterBroadcastChatMessage | |
+| OTAPI.Hooks.Net.ReceiveBytes | |
+| OTAPI.Hooks.Net.SendBytes | |
+| OTAPI.Hooks.Net.SendData | |
+| OTAPI.Hooks.Net.SendUnknownPacket | |
+| OTAPI.Hooks.Net.SendNetData | |
+| OTAPI.Hooks.Npc.PreAI | |
+| OTAPI.Hooks.Npc.PostAI | |
+| OTAPI.Hooks.Npc.BossBagItem | |
+| OTAPI.Hooks.Npc.Create | |
+| OTAPI.Hooks.Npc.PreDropLoot | |
+| OTAPI.Hooks.Npc.PostDropLoot | |
+| OTAPI.Hooks.Npc.Killed | |
+| OTAPI.Hooks.Npc.PreNetDefaults | |
+| OTAPI.Hooks.Npc.PostNetDefaults | |
+| OTAPI.Hooks.Npc.PreSetDefaultsById | |
+| OTAPI.Hooks.Npc.PostSetDefaultsById | |
+| OTAPI.Hooks.Npc.Spawn | |
+| OTAPI.Hooks.Npc.Strike | |
+| OTAPI.Hooks.Npc.PreTransform | |
+| OTAPI.Hooks.Npc.PostTransform | |
+| OTAPI.Hooks.Npc.PreUpdate | |
+| OTAPI.Hooks.Npc.PostUpdate | |
+| OTAPI.Hooks.Projectile.PreAI | |
+| OTAPI.Hooks.Projectile.PostAI | |
+| OTAPI.Hooks.Projectile.PreKill | |
+| OTAPI.Hooks.Projectile.PostKilled | |
+| OTAPI.Hooks.Projectile.PreSetDefaultsById | |
+| OTAPI.Hooks.Projectile.PostSetDefaultsById | |
+| OTAPI.Hooks.Projectile.PreUpdate | |
+| OTAPI.Hooks.Projectile.PostUpdate | |
+| OTAPI.Hooks.Wiring.AnnouncementBox | |
+| OTAPI.Hooks.World.IO.PreLoadWorld | |
+| OTAPI.Hooks.World.IO.PostLoadWorld | |
+| OTAPI.Hooks.World.IO.PreSaveWorld | |
+| OTAPI.Hooks.World.IO.PostSaveWorld | |
+| OTAPI.Hooks.World.DropMeteor | |
+| OTAPI.Hooks.World.Generate | |
+| OTAPI.Hooks.World.PreHardmode | |
+| OTAPI.Hooks.World.PostHardmode | |
+| OTAPI.Hooks.World.HardmodeTileUpdate | |
+| OTAPI.Hooks.World.SpawnNpc | |
+| OTAPI.Hooks.World.SpreadGrass | |
+| OTAPI.Hooks.World.Statue | |
