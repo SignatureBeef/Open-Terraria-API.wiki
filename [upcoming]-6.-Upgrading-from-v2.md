@@ -48,27 +48,27 @@ Use this table to see where your hook now resides.
 | OTAPI.Hooks.Player.PostUpdate | On.Terraria.Player.Update |
 | OTAPI.Hooks.Net.RemoteClient.PreReset | On.Terraria.RemoteClient.Reset |
 | OTAPI.Hooks.Net.RemoteClient.PostReset | On.Terraria.RemoteClient.Reset |
-| OTAPI.Hooks.Net.Socket.Accepted | |
-| OTAPI.Hooks.Net.Socket.Create | |
-| OTAPI.Hooks.Net.ReceiveData | |
-| OTAPI.Hooks.Net.StartBroadCasting | |
-| OTAPI.Hooks.Net.StopBroadCasting | |
-| OTAPI.Hooks.Net.CheckBytes | |
-| OTAPI.Hooks.Net.BeforeSendChatMessageToClient | |
-| OTAPI.Hooks.Net.AfterSendChatMessageToClient | |
-| OTAPI.Hooks.Net.BeforeBroadcastChatMessage | |
-| OTAPI.Hooks.Net.AfterBroadcastChatMessage | |
-| OTAPI.Hooks.Net.ReceiveBytes | |
-| OTAPI.Hooks.Net.SendBytes | |
-| OTAPI.Hooks.Net.SendData | |
-| OTAPI.Hooks.Net.SendUnknownPacket | |
-| OTAPI.Hooks.Net.SendNetData | |
-| OTAPI.Hooks.Npc.PreAI | |
-| OTAPI.Hooks.Npc.PostAI | |
-| OTAPI.Hooks.Npc.BossBagItem | |
-| OTAPI.Hooks.Npc.Create | |
-| OTAPI.Hooks.Npc.PreDropLoot | |
-| OTAPI.Hooks.Npc.PostDropLoot | |
+| OTAPI.Hooks.Net.Socket.Accepted | On.Terraria.Netplay.OnConnectionAccepted |
+| OTAPI.Hooks.Net.Socket.Create | OTAPI.Hooks.Netplay.CreateTcpListener |
+| OTAPI.Hooks.Net.ReceiveData | OTAPI.Hooks.MessageBuffer.GetData |
+| OTAPI.Hooks.Net.StartBroadCasting | On.Terraria.Netplay.StartBroadCasting |
+| OTAPI.Hooks.Net.StopBroadCasting | On.Terraria.Netplay.StopBroadCasting |
+| OTAPI.Hooks.Net.CheckBytes | On.Terraria.NetMessage.CheckBytes |
+| OTAPI.Hooks.Net.BeforeSendChatMessageToClient | On.Terraria.Chat.ChatHelper.SendChatMessageToClient |
+| OTAPI.Hooks.Net.AfterSendChatMessageToClient | On.Terraria.Chat.ChatHelper.SendChatMessageToClient |
+| OTAPI.Hooks.Net.BeforeBroadcastChatMessage | On.Terraria.Chat.ChatHelper.BroadcastChatMessage |
+| OTAPI.Hooks.Net.AfterBroadcastChatMessage | On.Terraria.Chat.ChatHelper.BroadcastChatMessage |
+| OTAPI.Hooks.Net.ReceiveBytes | On.Terraria.NetMessage.ReceiveBytes |
+| OTAPI.Hooks.Net.SendBytes | OTAPI.Hooks.NetMessage.SendBytes |
+| OTAPI.Hooks.Net.SendData | On.Terraria.NetMessage.SendData |
+| OTAPI.Hooks.Net.SendUnknownPacket | On.Terraria.NetMessage.OnPacketWrite |
+| OTAPI.Hooks.Net.SendNetData | On.Terraria.Net.NetManager.SendData |
+| OTAPI.Hooks.Npc.PreAI | On.Terraria.NPC.AI |
+| OTAPI.Hooks.Npc.PostAI | On.Terraria.NPC.AI |
+| OTAPI.Hooks.Npc.BossBagItem | OTAPI.Hooks.NPC.BossBag |
+| OTAPI.Hooks.Npc.Create | OTAPI.Hooks.NPC.Spawn |
+| OTAPI.Hooks.Npc.PreDropLoot | OTAPI.Hooks.NPC.DropLoot |
+| OTAPI.Hooks.Npc.PostDropLoot | OTAPI.Hooks.NPC.DropLoot |
 | OTAPI.Hooks.Npc.Killed | |
 | OTAPI.Hooks.Npc.PreNetDefaults | |
 | OTAPI.Hooks.Npc.PostNetDefaults | |
