@@ -46,8 +46,8 @@ Use this table to see where your hook now resides.
 | OTAPI.Hooks.Player.PostGreet | On.Terraria.NetMessage.greetPlayer |
 | OTAPI.Hooks.Player.PreUpdate | On.Terraria.Player.Update |
 | OTAPI.Hooks.Player.PostUpdate | On.Terraria.Player.Update |
-| OTAPI.Hooks.Net.RemoteClient.PreReset | |
-| OTAPI.Hooks.Net.RemoteClient.PostReset | |
+| OTAPI.Hooks.Net.RemoteClient.PreReset | On.Terraria.RemoteClient.Reset |
+| OTAPI.Hooks.Net.RemoteClient.PostReset | On.Terraria.RemoteClient.Reset |
 | OTAPI.Hooks.Net.Socket.Accepted | |
 | OTAPI.Hooks.Net.Socket.Create | |
 | OTAPI.Hooks.Net.ReceiveData | |
