@@ -5,7 +5,7 @@ The OTAPI.Hooks class still exists in OTAPI.dll, but is only provided for manual
 OTAPI.Runtime.dll is used for most traditional before/after wrapped hooks and can be subscribed to at runtime without the need of pre-compilation or custom IL/wrapping.
 
 # Additional files
-OTAPI v2 was a single dll, this version has a few more dependencies such as ModFramework and MonoMod. If you are concerned about too many files, try and use the new single file publish tools available for you from .net5+ otherwise add some extra assembly resolve handlers and place the binaries in a sub folder.
+OTAPI v2 was a single dll, this version has a few more dependencies such as ModFramework and MonoMod. If you are concerned about too many files, try and use the new single file publish tools available for you from .net5+ otherwise add some extra assembly resolve handlers and place the binaries in a sub folder or in embedded resources.
 
 Dependency on ModFramework is currently needed specifically for `ICollection<>`, which is used to replace `Terraria.tile`'s `Tile[]` arrays to an abstract implementation.
 In addition, it is also used to load supplemental modules that can feed in extra modifications written in other languages.
