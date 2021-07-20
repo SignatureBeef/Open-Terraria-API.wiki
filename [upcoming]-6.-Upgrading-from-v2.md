@@ -69,15 +69,15 @@ Use this table to see where your hook now resides.
 | OTAPI.Hooks.Npc.Create | OTAPI.Hooks.NPC.Spawn |
 | OTAPI.Hooks.Npc.PreDropLoot | OTAPI.Hooks.NPC.DropLoot |
 | OTAPI.Hooks.Npc.PostDropLoot | OTAPI.Hooks.NPC.DropLoot |
-| OTAPI.Hooks.Npc.Killed | |
-| OTAPI.Hooks.Npc.PreNetDefaults | |
-| OTAPI.Hooks.Npc.PostNetDefaults | |
-| OTAPI.Hooks.Npc.PreSetDefaultsById | |
-| OTAPI.Hooks.Npc.PostSetDefaultsById | |
-| OTAPI.Hooks.Npc.Spawn | |
-| OTAPI.Hooks.Npc.Strike | |
-| OTAPI.Hooks.Npc.PreTransform | |
-| OTAPI.Hooks.Npc.PostTransform | |
+| OTAPI.Hooks.Npc.Killed | OTAPI.Hooks.NPC.Killed |
+| OTAPI.Hooks.Npc.PreNetDefaults | On.Terraria.NPC.SetDefaultsFromNetId |
+| OTAPI.Hooks.Npc.PostNetDefaults | On.Terraria.NPC.SetDefaultsFromNetId |
+| OTAPI.Hooks.Npc.PreSetDefaultsById | On.Terraria.NPC.SetDefaults |
+| OTAPI.Hooks.Npc.PostSetDefaultsById | On.Terraria.NPC.SetDefaults |
+| OTAPI.Hooks.Npc.Spawn | OTAPI.Hooks.NPC.Spawn |
+| OTAPI.Hooks.Npc.Strike | On.Terraria.NPC.StrikeNPC |
+| OTAPI.Hooks.Npc.PreTransform | OTAPI.Hooks.NPC.Transforming |
+| OTAPI.Hooks.Npc.PostTransform | OTAPI.Hooks.NPC.Transforming |
 | OTAPI.Hooks.Npc.PreUpdate | |
 | OTAPI.Hooks.Npc.PostUpdate | |
 | OTAPI.Hooks.Projectile.PreAI | |
@@ -86,18 +86,18 @@ Use this table to see where your hook now resides.
 | OTAPI.Hooks.Projectile.PostKilled | |
 | OTAPI.Hooks.Projectile.PreSetDefaultsById | |
 | OTAPI.Hooks.Projectile.PostSetDefaultsById | |
-| OTAPI.Hooks.Projectile.PreUpdate | |
-| OTAPI.Hooks.Projectile.PostUpdate | |
-| OTAPI.Hooks.Wiring.AnnouncementBox | |
-| OTAPI.Hooks.World.IO.PreLoadWorld | |
-| OTAPI.Hooks.World.IO.PostLoadWorld | |
-| OTAPI.Hooks.World.IO.PreSaveWorld | |
-| OTAPI.Hooks.World.IO.PostSaveWorld | |
-| OTAPI.Hooks.World.DropMeteor | |
-| OTAPI.Hooks.World.Generate | |
-| OTAPI.Hooks.World.PreHardmode | |
-| OTAPI.Hooks.World.PostHardmode | |
-| OTAPI.Hooks.World.HardmodeTileUpdate | |
-| OTAPI.Hooks.World.SpawnNpc | |
-| OTAPI.Hooks.World.SpreadGrass | |
-| OTAPI.Hooks.World.Statue | |
+| OTAPI.Hooks.Projectile.PreUpdate | On.Terraria.NPC.UpdateNPC |
+| OTAPI.Hooks.Projectile.PostUpdate | On.Terraria.NPC.UpdateNPC |
+| OTAPI.Hooks.Wiring.AnnouncementBox | OTAPI.Hooks.Wiring.AnnouncementBox |
+| OTAPI.Hooks.World.IO.PreLoadWorld | On.Terraria.IO.WorldFile.LoadWorld |
+| OTAPI.Hooks.World.IO.PostLoadWorld | On.Terraria.IO.WorldFile.LoadWorld |
+| OTAPI.Hooks.World.IO.PreSaveWorld | On.Terraria.IO.WorldFile.SaveWorld |
+| OTAPI.Hooks.World.IO.PostSaveWorld | On.Terraria.IO.WorldFile.SaveWorld |
+| OTAPI.Hooks.World.DropMeteor | OTAPI.Hooks.WorldGen.Meteor |
+| OTAPI.Hooks.World.Generate | On.Terraria.WorldGen.GenerateWorld |
+| OTAPI.Hooks.World.PreHardmode | On.Terraria.WorldGen.StartHardmode |
+| OTAPI.Hooks.World.PostHardmode | On.Terraria.WorldGen.StartHardmode |
+| OTAPI.Hooks.World.HardmodeTileUpdate | OTAPI.Hooks.WorldGen.HardmodeTilePlace,OTAPI.Hooks.WorldGen. HardmodeTileUpdate |
+| OTAPI.Hooks.World.SpawnNpc | On.Terraria.NPC.SpawnNPC |
+| OTAPI.Hooks.World.SpreadGrass | On.Terraria.WorldGen.SpreadGrass |
+| OTAPI.Hooks.World.Statue | OTAPI.Hooks.Item.MechSpawn,OTAPI.Hooks.NPC.MechSpawn |
