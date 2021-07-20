@@ -78,16 +78,16 @@ Use this table to see where your hook now resides.
 | OTAPI.Hooks.Npc.Strike | On.Terraria.NPC.StrikeNPC |
 | OTAPI.Hooks.Npc.PreTransform | OTAPI.Hooks.NPC.Transforming |
 | OTAPI.Hooks.Npc.PostTransform | OTAPI.Hooks.NPC.Transforming |
-| OTAPI.Hooks.Npc.PreUpdate | |
-| OTAPI.Hooks.Npc.PostUpdate | |
-| OTAPI.Hooks.Projectile.PreAI | |
-| OTAPI.Hooks.Projectile.PostAI | |
-| OTAPI.Hooks.Projectile.PreKill | |
-| OTAPI.Hooks.Projectile.PostKilled | |
-| OTAPI.Hooks.Projectile.PreSetDefaultsById | |
-| OTAPI.Hooks.Projectile.PostSetDefaultsById | |
-| OTAPI.Hooks.Projectile.PreUpdate | On.Terraria.NPC.UpdateNPC |
-| OTAPI.Hooks.Projectile.PostUpdate | On.Terraria.NPC.UpdateNPC |
+| OTAPI.Hooks.Npc.PreUpdate | On.Terraria.NPC.UpdateNPC |
+| OTAPI.Hooks.Npc.PostUpdate | On.Terraria.NPC.UpdateNPC |
+| OTAPI.Hooks.Projectile.PreAI | On.Terraria.Projectile.AI |
+| OTAPI.Hooks.Projectile.PostAI | On.Terraria.Projectile.AI |
+| OTAPI.Hooks.Projectile.PreKill | On.Terraria.Projectile.Kill |
+| OTAPI.Hooks.Projectile.PostKilled | On.Terraria.Projectile.Kill |
+| OTAPI.Hooks.Projectile.PreSetDefaultsById | On.Terraria.Projectile.SetDefaults |
+| OTAPI.Hooks.Projectile.PostSetDefaultsById | On.Terraria.Projectile.SetDefaults |
+| OTAPI.Hooks.Projectile.PreUpdate | On.Terraria.Projectile.Update |
+| OTAPI.Hooks.Projectile.PostUpdate | On.Terraria.Projectile.Update |
 | OTAPI.Hooks.Wiring.AnnouncementBox | OTAPI.Hooks.Wiring.AnnouncementBox |
 | OTAPI.Hooks.World.IO.PreLoadWorld | On.Terraria.IO.WorldFile.LoadWorld |
 | OTAPI.Hooks.World.IO.PostLoadWorld | On.Terraria.IO.WorldFile.LoadWorld |
