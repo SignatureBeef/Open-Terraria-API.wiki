@@ -1,3 +1,23 @@
+<!--
+var arr = []; 
+document.querySelector('.preview-content,.markdown-body').querySelectorAll('h1,h2,h3,h4,h5,h6').forEach(e => arr.push({type: e.tagName, value: e.innerText.trim() }));
+var md = '| Contents |\n| -- |\n' + (arr.map(i => ({
+    ...i,
+    indent: parseInt(i.type.replace('H', '')) - 1,
+    href: '#' + i.value.toLowerCase().replace(/[^a-z\ ]/gi, '').replace(/[\ ]/gi, '-')
+})).map((i, ix) => ({
+    ...i,
+    line: `| ${Array.from(Array(i.indent)).map(_ => '&nbsp;&nbsp;').join('')}${i.indent > 0 ? '&#8627;' : ''}[${i.indent == 0 ? `${ix + 1}.` : ''} ${i.value}](${i.href}) |`
+})).map(i => i.line).join('\n'));
+window.prompt('Markdown', md)
+-->
+| Contents |
+| -- |
+| [1. Root Paths](#root-paths) |
+| [2. Precompiled dll](#precompiled-dll) |
+| [3. Lua](#lua) |
+| [4. JavaScript](#javascript) |
+
 This page will help you start making modifications of your own.
 
 To create a patch time modifications, you would add files to the relevant section of [OTAPI.Scripts](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts) or your would create your own [ModFramework Module](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/examples).
