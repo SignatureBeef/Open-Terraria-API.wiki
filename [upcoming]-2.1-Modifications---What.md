@@ -1,3 +1,27 @@
+<!--
+var arr = []; 
+document.querySelector('.preview-content,.markdown-body').querySelectorAll('h1,h2,h3,h4,h5,h6').forEach(e => arr.push({type: e.tagName, value: e.innerText.trim() }));
+var md = '| Contents |\n| -- |\n' + (arr.map(i => ({
+    ...i,
+    indent: parseInt(i.type.replace('H', '')) - 1,
+    href: '#' + i.value.toLowerCase().replace(/[^a-z\ ]/gi, '').replace(/[\ ]/gi, '-')
+})).map((i, ix) => ({
+    ...i,
+    line: `| ${Array.from(Array(i.indent)).map(_ => '&nbsp;&nbsp;').join('')}${i.indent > 0 ? '&#8627;' : ''}[${i.indent == 0 ? `${ix + 1}.` : ''} ${i.value}](${i.href}) |`
+})).map(i => i.line).join('\n'));
+window.prompt('Markdown', md)
+-->
+| Contents |
+| -- |
+| &nbsp;&nbsp;&#8627;[ What are modifications?](#what-are-modifications) |
+| &nbsp;&nbsp;&#8627;[ What languages can I use, and what limitations are there?](#what-languages-can-i-use-and-what-limitations-are-there) |
+| &nbsp;&nbsp;&#8627;[ Compiled .NET modifications (.dll's)](#compiled-net-modifications-dlls) |
+| &nbsp;&nbsp;&nbsp;&nbsp;&#8627;[ C# Top Level Scripts](#c-top-level-scripts) |
+| &nbsp;&nbsp;&nbsp;&nbsp;&#8627;[ C# Patches](#c-patches) |
+| &nbsp;&nbsp;&nbsp;&nbsp;&#8627;[ C# Shims](#c-shims) |
+| &nbsp;&nbsp;&nbsp;&nbsp;&#8627;[ Javascript](#javascript) |
+| &nbsp;&nbsp;&nbsp;&nbsp;&#8627;[ Lua](#lua) |
+
 ## What are modifications?
 Modifications are plugins that can alter the assembly at either runtime or at patch time, and can be written in various languages.
 
