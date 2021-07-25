@@ -97,7 +97,7 @@ Use this table to see where your hook now resides.
 | OTAPI.Hooks.World.Generate | On.Terraria.WorldGen.GenerateWorld |
 | OTAPI.Hooks.World.PreHardmode | On.Terraria.WorldGen.StartHardmode |
 | OTAPI.Hooks.World.PostHardmode | On.Terraria.WorldGen.StartHardmode |
-| OTAPI.Hooks.World.HardmodeTileUpdate | OTAPI.Hooks.WorldGen.HardmodeTilePlace,OTAPI.Hooks.WorldGen.HardmodeTileUpdate |
+| OTAPI.Hooks.World.HardmodeTileUpdate | OTAPI.Hooks.WorldGen.HardmodeTilePlace<br/>OTAPI.Hooks.WorldGen.HardmodeTileUpdate |
 | OTAPI.Hooks.World.SpawnNpc | On.Terraria.NPC.SpawnNPC |
 | OTAPI.Hooks.World.SpreadGrass | On.Terraria.WorldGen.SpreadGrass |
-| OTAPI.Hooks.World.Statue | OTAPI.Hooks.Item.MechSpawn,OTAPI.Hooks.NPC.MechSpawn |
+| OTAPI.Hooks.World.Statue | OTAPI.Hooks.Item.MechSpawn<br/>OTAPI.Hooks.NPC.MechSpawn |
