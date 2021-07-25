@@ -35,6 +35,7 @@ Note: Currently only steam and GOG installations are supported out of the box.
 * Currently there is no bundling (MacOS app...) - I'm looking into it as time allows.
 * Linux installations do not -easily- work just yet. Some strange issues have cropped up during testing which seem to relate to Roslyn or NLua, however it has been possible to get it running by having no plugins on startup, but later hot loaded/dropped in after launch.
 * Install path may need to be persisted
+* MacOS permissions - popup for each .dll used. To fix, open `Security & Privacy > General` and Open / Allow anyway - once launched it should remember until the next update. These files are OTAPI and the .net5 runtimes, you may also review and build every bit of code to confirm. It's also possible to change `Privacy > Developer Tools > Terminal` to not prompt for messages, but this is totally not recommended due to the potential security hole.
 
 # Running the launcher
 * Windows - double click OTAPI.Client.Launcher.exe
