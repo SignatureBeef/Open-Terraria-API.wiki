@@ -1,8 +1,3 @@
-Creating a OTAPI.dll or OTAPI.exe is totally built into the new OTAPI.Patcher CLI program as a set of questions.
-Simply clone the upcoming branch, restore nuget packages and run the OTAPI.Patcher.
-
-[![Travis (.com) branch](https://img.shields.io/travis/com/DeathCradle/Open-Terraria-API/upcoming?label=build&logo=travis)](https://travis-ci.com/DeathCradle/Open-Terraria-API) [![AppVeyor branch](https://img.shields.io/appveyor/build/DeathCradle/Open-Terraria-API/upcoming?label=build&logo=appveyor)](https://ci.appveyor.com/project/DeathCradle/open-terraria-api)
-
 <!--
 var arr = []; 
 document.querySelector('.preview-content,.markdown-body').querySelectorAll('h1,h2,h3,h4,h5,h6').forEach(e => arr.push({type: e.tagName, value: e.innerText.trim() }));
@@ -23,6 +18,11 @@ window.prompt('Markdown', md)
 | &nbsp;&nbsp;&#8627;[ Patcher options](#patcher-options) |
 | &nbsp;&nbsp;&#8627;[ Running the server](#running-the-server) |
 | [5. Producing the launcher, a patched OTAPI.exe](#producing-the-launcher-a-patched-otapiexe) |
+
+Creating a OTAPI.dll or OTAPI.exe is totally built into the new OTAPI.Patcher CLI program as a set of questions.
+Simply clone the upcoming branch, restore nuget packages and run the OTAPI.Patcher.
+
+[![Travis (.com) branch](https://img.shields.io/travis/com/DeathCradle/Open-Terraria-API/upcoming?label=build&logo=travis)](https://travis-ci.com/DeathCradle/Open-Terraria-API) [![AppVeyor branch](https://img.shields.io/appveyor/build/DeathCradle/Open-Terraria-API/upcoming?label=build&logo=appveyor)](https://ci.appveyor.com/project/DeathCradle/open-terraria-api)
 
 # Prerequisites
 * [.NET5 SDK](https://dotnet.microsoft.com/download/dotnet/5.0)
