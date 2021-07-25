@@ -1,8 +1,26 @@
+<!--
+var arr = []; 
+document.querySelector('.preview-content,.markdown-body').querySelectorAll('h1,h2,h3,h4,h5,h6').forEach(e => arr.push({type: e.tagName, value: e.innerText.trim() }));
+var md = '| Contents |\n| -- |\n' + (arr.map(i => ({
+    ...i,
+    indent: parseInt(i.type.replace('H', '')) - 1,
+    href: '#' + i.value.toLowerCase().replace(/[^a-z\ ]/gi, '').replace(/[\ ]/gi, '-')
+})).map((i, ix) => ({
+    ...i,
+    line: `| ${Array.from(Array(i.indent)).map(_ => '&nbsp;&nbsp;').join('')}${i.indent > 0 ? '&#8627;' : ''}[${i.indent == 0 ? `${ix + 1}.` : ''} ${i.value}](${i.href}) |`
+})).map(i => i.line).join('\n'));
+window.prompt('Markdown', md)
+-->
+| Contents |
+| -- |
+| [1. Simple starter template](#simple-starter-template) |
+| [2. Try a hook](#try-a-hook) |
+
 OTAPI itself is _mostly*_ a normal class library - you can selectively call methods in a custom host exe, or you can call the entry point and run the modded server itself.
  
 Using OTAPI itself means you also need to know how to navigate the vanilla game code, mostly using ILSpy/dnSpy and Visual Studios decompile tools.
 
-## Simple starter template
+# Simple starter template
 
 1. Create and navigate to a new folder for your test/example project to live
 
@@ -34,7 +52,7 @@ namespace example
 }
 ```
 
-## Try a hook
+# Try a hook
 ```csharp
 using System;
 
