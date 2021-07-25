@@ -3,6 +3,27 @@ Simply clone the upcoming branch, restore nuget packages and run the OTAPI.Patch
 
 [![Travis (.com) branch](https://img.shields.io/travis/com/DeathCradle/Open-Terraria-API/upcoming?label=build&logo=travis)](https://travis-ci.com/DeathCradle/Open-Terraria-API) [![AppVeyor branch](https://img.shields.io/appveyor/build/DeathCradle/Open-Terraria-API/upcoming?label=build&logo=appveyor)](https://ci.appveyor.com/project/DeathCradle/open-terraria-api)
 
+<!--
+var arr = []; 
+document.querySelector('.preview-content,.markdown-body').querySelectorAll('h1,h2,h3,h4,h5,h6').forEach(e => arr.push({type: e.tagName, value: e.innerText.trim() }));
+var md = '| Contents |\n| -- |\n' + (arr.map(i => ({
+    ...i,
+    indent: parseInt(i.type.replace('H', '')) - 1,
+    href: '#' + i.value.toLowerCase().split(' ').join('-').split('.').join('').split(',').join('')
+})).map((i, ix) => ({
+    ...i,
+    line: `| ${Array.from(Array(i.indent)).map(_ => '&nbsp;&nbsp;').join('')}${i.indent > 0 ? '&#8627;' : ''}[${i.indent == 0 ? `${ix + 1}.` : ''} ${i.value}](${i.href}) |`
+})).map(i => i.line).join('\n'));
+window.prompt('Markdown', md)
+-->
+| Contents |
+| -- |
+| [1. Prerequisites](#prerequisites) |
+| [2. Producing a patched server OTAPI.dll](#producing-a-patched-server-otapidll) |
+| &nbsp;&nbsp;&#8627;[ Patcher options](#patcher-options) |
+| &nbsp;&nbsp;&#8627;[ Running the server](#running-the-server) |
+| [5. Producing the launcher, a patched OTAPI.exe](#producing-the-launcher-a-patched-otapiexe) |
+
 # Prerequisites
 * [.NET5 SDK](https://dotnet.microsoft.com/download/dotnet/5.0)
 * Terminal or powershell, with git and dotnet working
