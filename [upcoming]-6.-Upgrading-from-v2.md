@@ -1,3 +1,25 @@
+<!--
+var arr = []; 
+document.querySelector('.preview-content,.markdown-body').querySelectorAll('h1,h2,h3,h4,h5,h6').forEach(e => arr.push({type: e.tagName, value: e.innerText.trim() }));
+var md = '| Contents |\n| -- |\n' + (arr.map(i => ({
+    ...i,
+    indent: parseInt(i.type.replace('H', '')) - 1,
+    href: '#' + i.value.toLowerCase().replace(/[^a-z\ ]/gi, '').replace(/[\ ]/gi, '-')
+})).map((i, ix) => ({
+    ...i,
+    line: `| ${Array.from(Array(i.indent)).map(_ => '&nbsp;&nbsp;').join('')}${i.indent > 0 ? '&#8627;' : ''}[${i.indent == 0 ? `${ix + 1}.` : ''} ${i.value}](${i.href}) |`
+})).map(i => i.line).join('\n'));
+window.prompt('Markdown', md)
+-->
+| Contents |
+| -- |
+| [1. Hooks](#hooks) |
+| [2. Additional files](#additional-files) |
+| [3. Cross plugin support](#cross-plugin-support) |
+| [4. Porting ITile](#porting-itile) |
+| [5. Porting examples](#porting-examples) |
+| [6. Hook upgrade paths](#hook-upgrade-paths) |
+
 # Hooks
 Even though OTAPI3 is a complete re-write, most of the hooks still exist in one form or another - they have either been rewritten, renamed to align better with Terraria conventions or are completely supported by auto-generated runtime hooks.
 
