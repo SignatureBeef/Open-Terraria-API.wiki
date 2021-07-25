@@ -9,7 +9,7 @@ document.querySelector('.preview-content,.markdown-body').querySelectorAll('h1,h
 var md = '| Contents |\n| -- |\n' + (arr.map(i => ({
     ...i,
     indent: parseInt(i.type.replace('H', '')) - 1,
-    href: '#' + i.value.toLowerCase().split(' ').join('-').split('.').join('').split(',').join('')
+    href: '#' + i.value.toLowerCase().replace(/[^a-z\ ]/gi, '').replace(/[\ ]/gi, '-')
 })).map((i, ix) => ({
     ...i,
     line: `| ${Array.from(Array(i.indent)).map(_ => '&nbsp;&nbsp;').join('')}${i.indent > 0 ? '&#8627;' : ''}[${i.indent == 0 ? `${ix + 1}.` : ''} ${i.value}](${i.href}) |`
