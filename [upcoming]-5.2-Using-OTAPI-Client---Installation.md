@@ -38,7 +38,8 @@ Note: Currently only steam and GOG installations are supported out of the box.
 
 # Running the launcher
 * Windows - double click OTAPI.Client.Launcher.exe
-* MacOS & Linux - open the terminal and run: ./OTAPI.Client.Laucher
+* Linux - open the terminal and run: ./OTAPI.Client.Laucher
+* MacOS - copy the OTAPI.app to your applications folder, and then run normally. you can also cd into the OTAPI.app and run in CLI like linux.
 
 You will then be shown a GUI/window with a install path and a bunch of menu items/buttons, which can be used to install or run the otapi.
 
