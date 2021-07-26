@@ -1,3 +1,24 @@
+<!--
+var arr = []; 
+document.querySelector('.preview-content,.markdown-body').querySelectorAll('h1,h2,h3,h4,h5,h6').forEach(e => arr.push({type: e.tagName, value: e.innerText.trim() }));
+var md = '| Contents |\n| -- |\n' + (arr.map(i => ({
+    ...i,
+    indent: parseInt(i.type.replace('H', '')) - 1,
+    href: '#' + i.value.toLowerCase().replace(/[^a-z\ ]/gi, '').replace(/[\ ]/gi, '-')
+})).map((i, ix) => ({
+    ...i,
+    line: `| ${Array.from(Array(i.indent)).map(_ => '&nbsp;&nbsp;').join('')}${i.indent > 0 ? '&#8627;' : ''}[${i.indent == 0 ? `${ix + 1}.` : ''} ${i.value}](${i.href}) |`
+})).map(i => i.line).join('\n'));
+window.prompt('Markdown', md)
+-->
+| Contents |
+| -- |
+| [1. About](#about) |
+| [2. Supported Terraria Versions](#supported-terraria-versions) |
+| [3. Installation](#installation) |
+
+# About
+
 The Open Terraria API, known as OTAPI, is a low-level API for Terraria that rewrites and hooks into the official binaries for others to use.
 
 It is primarily a server modification for the PC edition of Terraria, however v3 has seen additional support for the PC client assemblies, and the mobile windows server assembly too.
@@ -17,7 +38,7 @@ The stack consists upon:
 * [FNA](https://github.com/FNA-XNA/FNA/), for use on the client variants, for a consistent codebase on all platforms. Servers use the [Xna shims](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/Shims/Xna) instead.
 * [MonoMod](https://github.com/MonoMod/MonoMod), for applying patches and generating runtime events/hooks.
 
-## Terraria support
+# Supported Terraria Versions
 Server assemblies used in the patching process are freely available at [Terraria's website](http://terraria.org).
 
 If you intend to patch a client version, you must own an existing copy of Terraria and have it installed in the default path of your machine. The [OTAPI Project](https://github.com/DeathCradle/Open-Terraria-API/) does not host or contain the original source file so it will extract files from and patch your existing installation.
@@ -38,3 +59,8 @@ All OTAPI builds support C#/lua/js scripts via plugins, however you may need to 
 | iOS Client | not supported or planned |  | &#x2612; |
 | Android Client | not supported or planned |  | &#x2612; |
 | tModLoader Server | work has conducted in testing support for TML on Terraria 1.3, but no clear outcome until 1.4 support is released. | 1.3.5.3 | &#x2612; |
+
+# Installation
+For servers all you need to do is add a NuGet reference to OTAPI. See more in the [wiki topic about server usage](https://github.com/DeathCradle/Open-Terraria-API/wiki/%5Bupcoming%5D-5.1-Using-OTAPI-Server).
+
+For client installations, you can download the launcher from the [releases section](https://github.com/DeathCradle/Open-Terraria-API/releases), and follow the [wiki topic](https://github.com/DeathCradle/Open-Terraria-API/wiki/%5Bupcoming%5D-5.2-Using-OTAPI-Client---Installation).
