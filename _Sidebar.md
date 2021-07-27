@@ -10,7 +10,7 @@
 * [6. Upgrading from v2](https://github.com/DeathCradle/Open-Terraria-API/wiki/%5Bupcoming%5D-6.-Upgrading-from-v2)
 
 ###### [LEGACY](https://github.com/DeathCradle/Open-Terraria-API/tree/master)
-* [[About|Home]]
+* [[About|About]]
 * [[Building|Building]]
 * [[Hooks|Hooks]]
 * Modifications
