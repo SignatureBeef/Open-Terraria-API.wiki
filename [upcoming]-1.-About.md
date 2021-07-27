@@ -16,6 +16,7 @@ window.prompt('Markdown', md)
 | [1. About](#about) |
 | [2. Supported Terraria Versions](#supported-terraria-versions) |
 | [3. Installation](#installation) |
+| [4. Previews](#previews) |
 
 # About
 
@@ -64,3 +65,8 @@ All OTAPI builds support C#/lua/js scripts via plugins, however you may need to 
 For servers all you need to do is add a NuGet reference to OTAPI. See more in the [wiki topic about server usage](https://github.com/DeathCradle/Open-Terraria-API/wiki/%5Bupcoming%5D-5.1-Using-OTAPI-Server).
 
 For client installations, you can download the launcher from the [releases section](https://github.com/DeathCradle/Open-Terraria-API/releases), and follow the [wiki topic](https://github.com/DeathCradle/Open-Terraria-API/wiki/%5Bupcoming%5D-5.2-Using-OTAPI-Client---Installation).
+
+# Previews
+[[https://github.com/DeathCradle/Open-Terraria-API/blob/upcoming/docs/otapi-launcher-1.png|OTAPI Launcher Preview]]
+[[https://github.com/DeathCradle/Open-Terraria-API/blob/upcoming/docs/otapi-server-1.png|OTAPI Server Preview]]
+[[https://github.com/DeathCradle/Open-Terraria-API/blob/upcoming/docs/otapi-patcher-1.png|OTAPI Patcher Preview]]
