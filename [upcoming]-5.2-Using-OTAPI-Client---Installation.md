@@ -20,6 +20,7 @@ window.prompt('Markdown', md)
 | [5. Install OTAPI using the Launcher](#install-otapi-using-the-launcher) |
 | [6. Running Vanilla](#running-vanilla) |
 | [7. Running OTAPI / the modded game](#running-otapi--the-modded-game) |
+| [8. Preview](#preview) |
 
 # Disclaimer
 You must already own Terraria for OTAPI to work - we do not host any of base game files, nor do we want to step on relogics toes. 
@@ -55,3 +56,6 @@ If enabled, the `Launch normal Terraria (vanilla)` UI button can be used to laun
 
 # Running OTAPI / the modded game
 To run OTAPI, ensure you have installed it (the UI will try and disable it when OTAPI is not found). Once enabled, the `Launch modded Terraria (otapi)` button can be used to boot into the modded game. This will load Terraria in the new platform built on .net5(6 soon), using the launchers installation as it has come preshipped with most of the libraries needed, and the rest were downloaded during patch time.
+
+# Preview
+[[https://github.com/DeathCradle/Open-Terraria-API/blob/upcoming/docs/otapi-launcher-1.png|OTAPI Launcher Preview]]
