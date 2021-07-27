@@ -24,7 +24,9 @@ window.prompt('Markdown', md)
 # Disclaimer
 You must already own Terraria for OTAPI to work - we do not host any of base game files, nor do we want to step on relogics toes. 
 
-For OTAPI to function it must extract data from the base game in order to apply modifications, and to run the modified game while also maintaining a pristine base game installation.
+For OTAPI to function it must extract data from the base game for local modifications, and to run the modified game while also maintaining a pristine base game installation.
+
+The Launcher is a cross platform GUI tool to automate the entire process of patching, installing and launching OTAPI in a local installation. 
 
 # Download
 The OTAPI launcher can be downloaded for your specific platform over in the [releases section](https://github.com/DeathCradle/Open-Terraria-API/releases).
