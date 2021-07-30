@@ -70,3 +70,4 @@ For client installations, you can download the launcher from the [releases secti
 [[https://github.com/DeathCradle/Open-Terraria-API/blob/upcoming/docs/otapi-launcher-1.png|OTAPI Launcher Preview]]
 [[https://github.com/DeathCradle/Open-Terraria-API/blob/upcoming/docs/otapi-server-1.png|OTAPI Server Preview]]
 [[https://github.com/DeathCradle/Open-Terraria-API/blob/upcoming/docs/otapi-patcher-1.png|OTAPI Patcher Preview]]
+[[https://github.com/DeathCradle/Open-Terraria-API/blob/upcoming/docs/otapi-game-1.png|OTAPI Game Preview]]
