@@ -47,7 +47,7 @@ Simply clone the upcoming branch, restore nuget packages and run the OTAPI.Patch
 ```
 dotnet restore OTAPI.Mods.sln
 dotnet restore OTAPI.Server.Launcher.sln
-dotnet restore OTAPI.Client.Installer.sln
+dotnet restore OTAPI.Client.Launcher.sln
 ```
 5. Clean and build the mod patching solution. Rebuilding will ensure any changes to external scripts are copied during project building.
 
@@ -79,7 +79,7 @@ This will download TerrariaServer for Mobile, patch it and produce a OTAPI.dll.
 
 This will search for a pre-installed Terraria directory as part of known Steam or GOG locations.
 <br/>
-It will produce a OTAPI.exe that can be installed back to the source directory in a later step.
+It will produce a OTAPI.exe that is later used to run the modded game.
 
 ## Running the server
 To run the server there is an example [OTAPI.Server.Launcher](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Server.Launcher) project that demos that you can compile and register to events provided by OTAPI.dll and OTAPI.Runtime.dll.
