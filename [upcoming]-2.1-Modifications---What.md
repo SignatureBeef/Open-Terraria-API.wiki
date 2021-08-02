@@ -34,7 +34,7 @@ OTAPI's NuGet package is primarily built using a collection of patch time modifi
 These scripts are loaded into the AppDomain when Terraria starts, and can alter the runtime experience by subscribing to [ModFramework events](https://github.com/DeathCradle/ModFramework.NET/blob/default/ModFramework/ModificationAttribute.cs#L30), OTAPI patch time-injected callbacks, or Terraria runtime events (generated dynamically from the Terraria assembly, as OTAPI.Runtime.dll).
 
 
-OTAPI has a few small runtime examples that can be found in the [Client Installer](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Client.Installer), [Server Launcher](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Server.Launcher), or in the [Runtime examples](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/examples).
+OTAPI has a few small runtime examples that can be found in the [Client Launcher](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Client.Launcher), [Server Launcher](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Server.Launcher), or in the [Runtime examples](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/examples).
 
 ## What languages can I use, and what limitations are there?
 
@@ -46,7 +46,7 @@ Plugin Directory: /modifications
 ModFramework uses the modifications directory to look for .dll plugins to load upon startup of patch and runtime events. 
 Your assembly will then be piped to both ModFramework and MonoMod.
 
-ModFramework will allow your plugin to register a static method decorated with a [ModificationAttribute](https://github.com/DeathCradle/Open-Terraria-API/blob/upcoming/ModFramework/ModificationAttribute.cs#L88) which can be used to hook into [ModFramework events](https://github.com/DeathCradle/ModFramework.NET/blob/default/ModFramework/ModificationAttribute.cs#L30).
+ModFramework will allow your plugin to register a static method decorated with a [ModificationAttribute](https://github.com/DeathCradle/ModFramework.NET/blob/default/ModFramework/ModificationAttribute.cs#L93) which can be used to hook into [ModFramework events](https://github.com/DeathCradle/ModFramework.NET/blob/default/ModFramework/ModificationAttribute.cs#L30).
 <br/>
 MonoMod will allow you to declare C# to be merged into the final assembly, or to describe [MonoMod patches](https://github.com/MonoMod/MonoMod#example-patch) to rework the Terraria assembly.
 
@@ -103,7 +103,7 @@ Use javascript for creating patch or runtime modifications. These scripts can im
 <br/>
 [Server runtime example](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Server.Launcher/clearscript)
 <br/>
-[Client runtime example](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Client.Installer/clearscript)
+[Client runtime example](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Client.Launcher/clearscript)
 
 ### Lua
 Supports: Defining metadata using Mono.Cecil, Patch time events, Runtime events, One file format, ES6 modules
@@ -118,4 +118,4 @@ Use .lua files to create a patch or runtime modifications. The [ModFramework.Mod
 <br/>
 [Server runtime example](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Server.Launcher/lua)
 <br/>
-[Client runtime example](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Client.Installer/lua)
+[Client runtime example](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Client.Launcher/lua)
