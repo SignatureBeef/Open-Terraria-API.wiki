@@ -19,6 +19,7 @@ window.prompt('Markdown', md)
 | &nbsp;&nbsp;&nbsp;&nbsp;&#8627;[ C# Top Level Scripts](#c-top-level-scripts) |
 | &nbsp;&nbsp;&nbsp;&nbsp;&#8627;[ C# Patches](#c-patches) |
 | &nbsp;&nbsp;&nbsp;&nbsp;&#8627;[ C# Shims](#c-shims) |
+| &nbsp;&nbsp;&nbsp;&nbsp;&#8627;[ C# Scripting](#c-scripting) |
 | &nbsp;&nbsp;&nbsp;&nbsp;&#8627;[ Javascript](#javascript) |
 | &nbsp;&nbsp;&nbsp;&nbsp;&#8627;[ Lua](#lua) |
 
@@ -87,6 +88,15 @@ Plugin Directory: /csharp/plugins/shims
 The shim directory is essentially just a folder based structure, each that can contain one or more files that will be compiled into a single assembly and then loaded as a normal C# dll/assembly through MonoMod.
 
 [See OTAPI's shim examples here](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Scripts/Shims).
+
+### C# Scripting
+Supports: Runtime events, One file format
+<br/>
+Plugin Directory: /csharp/plugins/scripts
+
+Scripts are csharp (.cs) files that are loaded at runtime and can attach to the runtime hooks. These files have hot reload support which can speed up your development.
+
+[See OTAPI's Script examples here](https://github.com/DeathCradle/Open-Terraria-API/tree/upcoming/OTAPI.Client.Launcher/csharp/plugins/scripts).
 
 ### Javascript
 Supports: Defining metadata using Mono.Cecil, Patch time events, Runtime events, One file format, ES6 modules
