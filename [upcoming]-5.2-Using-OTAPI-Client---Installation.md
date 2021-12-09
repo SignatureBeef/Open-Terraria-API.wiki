@@ -37,7 +37,7 @@ Note: Currently only steam and GOG installations are supported out of the box.
 # Known issues
 * Linux installations do not -easily- work just yet. Some strange issues have cropped up during testing which seem to relate to Roslyn or NLua, however it has been possible to get it running by having no plugins on startup, but later hot loaded/dropped in after launch.
 * Install path may need to be persisted
-* MacOS permissions - popup for each .dll used. To fix, open `Security & Privacy > General` and Open / Allow anyway - once launched it should remember until the next update. These files are OTAPI and the .net5 runtimes, you may also review and build every bit of code to confirm. It's also possible to change `Privacy > Developer Tools > Terminal` to not prompt for messages, but this is totally not recommended due to the potential security hole.
+* MacOS permissions - popup for each .dll used. To fix, open `Security & Privacy > General` and Open / Allow anyway - once launched it should remember until the next update. These files are OTAPI and the .net6 runtimes, you may also review and build every bit of code to confirm. It's also possible to change `Privacy > Developer Tools > Terminal` to not prompt for messages, but this is totally not recommended due to the potential security hole.
 
 # Running the launcher
 * Windows - double click OTAPI.Client.Launcher.exe
@@ -55,7 +55,7 @@ Once completed you will see "Install complete"...unless however you get unlucky.
 If enabled, the `Launch normal Terraria (vanilla)` UI button can be used to launch the regular/untouched game. This may not work if your installation path is not set correctly, however you can still continue to use the regular way you open Terraria from Gog/steam in the past.
 
 # Running OTAPI / the modded game
-To run OTAPI, ensure you have installed it (the UI will try and disable it when OTAPI is not found). Once enabled, the `Launch modded Terraria (otapi)` button can be used to boot into the modded game. This will load Terraria in the new platform built on .net5(6 soon), using the launchers installation as it has come preshipped with most of the libraries needed, and the rest were downloaded during patch time.
+To run OTAPI, ensure you have installed it (the UI will try and disable it when OTAPI is not found). Once enabled, the `Launch modded Terraria (otapi)` button can be used to boot into the modded game. This will load Terraria in the new platform built on .net6, using the launchers installation as it has come preshipped with most of the libraries needed, and the rest were downloaded during patch time.
 
 # Preview
 [[https://github.com/DeathCradle/Open-Terraria-API/blob/upcoming/docs/otapi-launcher-1.png|OTAPI Launcher Preview]]
