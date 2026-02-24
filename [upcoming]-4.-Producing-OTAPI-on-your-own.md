@@ -58,11 +58,11 @@ dotnet build OTAPI.Mods.sln
 
 6. Move to the output directory, where all the assemblies are located
 
-`cd OTAPI.Patcher/bin/Debug/net5.0`
+`cd OTAPI.Patcher/bin/Debug/net9.0`
 
 7. Run the project and wait for it to ask what you wish to patch.
 
-`dotnet run --project ../../../OTAPI.Patcher.csproj --framework net5.0`
+`dotnet run --project ../../../OTAPI.Patcher.csproj --framework net9.0`
 
 ## Patcher options
 The patcher will currently present you the following options, depending on what you wish to do will also determine how you later run the output assembly.
